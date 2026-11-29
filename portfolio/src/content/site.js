@@ -103,9 +103,8 @@ export const site = {
   },
 
   seo: {
-    // TODO: confirm with Sharayu — set VITE_SITE_URL (or this fallback) to the final domain.
     // Public root URL of the site including any base path, without a trailing slash.
-    siteUrl: (import.meta.env.VITE_SITE_URL || 'https://girishnikam.github.io/sharayu-engineering').replace(
+    siteUrl: (import.meta.env.VITE_SITE_URL || 'https://sharayuengineering.in').replace(
       /\/+$/,
       '',
     ),

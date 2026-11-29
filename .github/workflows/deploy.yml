@@ -43,9 +43,11 @@ jobs:
       - name: Build and prerender
         run: npm run build
         env:
-          # base_path is "/<repo>" on github.io and "" on a custom domain.
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
-          VITE_SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          # Served from the root of the custom domain (sharayuengineering.in).
+          # Override with the BASE_PATH / SITE_URL repository variables if hosting changes,
+          # e.g. BASE_PATH=/sharayu-engineering/ for a github.io project URL.
+          BASE_PATH: ${{ vars.BASE_PATH || '/' }}
+          VITE_SITE_URL: ${{ vars.SITE_URL || 'https://sharayuengineering.in' }}
 
       - uses: actions/upload-pages-artifact@v4
         with:

@@ -74,16 +74,14 @@ Also replace `public/favicon.svg` with the official mark if desired.
 1. In the repository, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
 2. Push to `master` (or run the workflow manually).
 
-The workflow sets the base path automatically (`/sharayu-engineering/` on github.io, `/` on a custom
-domain). Canonical URLs and the sitemap use `VITE_SITE_URL`; set a repository variable `SITE_URL`
-(e.g. `https://www.example.com`) once the final domain is confirmed.
-<!-- TODO: confirm with Sharayu — final domain. -->
+The site is served from the root of the custom domain **https://sharayuengineering.in** (set under
+**Settings → Pages → Custom domain**; DNS is managed at GoDaddy). The workflow builds with `BASE_PATH=/`
+and `VITE_SITE_URL=https://sharayuengineering.in`, which drive asset paths, canonical URLs and the sitemap.
+To host elsewhere, override them with the `BASE_PATH` / `SITE_URL` repository variables
+(e.g. `BASE_PATH=/sharayu-engineering/` for a `github.io/<repo>` URL).
 
-To reproduce the GitHub Pages build locally:
+To reproduce the production build locally:
 
 ```powershell
-$env:BASE_PATH='/sharayu-engineering/'; npm run build; npm run preview
+npm run build; npm run preview
 ```
-
-> Note: on a github.io project site, `robots.txt` is only honoured at the domain root; it takes full
-> effect once a custom domain is configured. The sitemap can still be submitted in Google Search Console.
