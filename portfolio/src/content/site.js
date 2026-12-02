@@ -10,11 +10,6 @@ export const site = {
   headlineSlogan: 'Protecting Lives. Securing Tomorrow.',
   footerSlogan: 'One Partner. Complete Fire Solution. Total Peace of Mind.',
   closingLine: "We don't just install systems, we create safer environments for a better tomorrow.",
-  association: {
-    prefix: 'in association with',
-    name: 'Vishwaraaj Industrial Projects',
-    description: 'Government of Maharashtra Licensed Fire Prevention & Life Safety Agency',
-  },
 
   brand: {
     // Place the official logo in public/images/ and set its path here (e.g. 'images/logo.png').
@@ -37,9 +32,9 @@ export const site = {
         id: 'corporate',
         label: 'Corporate Office',
         address:
-          'Vishwaraaj Industrial Projects (Sharayu Engineering), Kalpvruksha Apartment, Near Raghunandan Hall, Prayeja City Link Road, Vadgaon Budruk, Pune – 411051',
-        locality: 'Pune',
-        postalCode: '411051',
+          'SS Shriram Circle, Kankuri Road, Shirdi, Tal. Rahta, Dist. Ahilyanagar – 423109',
+        locality: 'Shirdi',
+        postalCode: '423109',
       },
       {
         id: 'registered',
@@ -80,7 +75,6 @@ export const site = {
       { label: 'Our Process', to: '/process' },
       { label: 'Industries We Serve', to: '/industries' },
       { label: 'Our Clients', to: '/clients' },
-      { label: 'Business Association', to: '/association' },
       { label: 'Areas We Serve', to: '/areas-we-serve' },
       { label: 'Contact Us', to: '/contact' },
     ],

@@ -58,18 +58,6 @@ export default function ServiceDetailPage() {
 
           <aside className={styles.aside}>
             <Media src={service.image} alt={title} icon={service.icon} label={title} />
-            {service.standards.length ? (
-              <div className={shared.panel}>
-                <h2 className={shared.panelTitle}>{serviceDetail.standardsTitle}</h2>
-                <ul className="chip-list">
-                  {service.standards.map((standard) => (
-                    <li key={standard} className="chip chip--navy">
-                      {standard}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
             {service.applications.length ? (
               <div className={shared.panel}>
                 <h2 className={shared.panelTitle}>{serviceDetail.applicationsTitle}</h2>

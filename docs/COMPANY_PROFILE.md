@@ -178,6 +178,8 @@ We are proud to have earned the trust of leading industries, healthcare institut
 
 ## 8. Business Association
 
+> ⚠️ **Not used on the website** — removed at the owner's request. Kept here only as a record of the source PDF.
+
 **Strengthening safety through collaboration.**
 Delivering trusted fire protection solutions with expertise, compliance and commitment.
 
@@ -219,7 +221,7 @@ Get in touch with us for fire safety solutions, consultations, NOC support or an
 
 | Channel | Details |
 |---|---|
-| **Corporate Office** | Vishwaraaj Industrial Projects (Sharayu Engineering), Kalpvruksha Apartment, Near Raghunandan Hall, Prayeja City Link Road, Vadgaon Budruk, Pune – 411051 |
+| **Corporate Office** | SS Shriram Circle, Kankuri Road, Shirdi, Tal. Rahta, Dist. Ahilyanagar – 423109 *(updated from the company's visiting card; replaces the former Pune office)* |
 | **Registered Office** | A/P Derde Korhale, Tal. Kopargaon, Dist. Ahilyanagar – 423601 |
 | **Phone** | 9527139867 (use `+91 95271 39867` for `tel:` / WhatsApp links) |
 | **Email** | sharayuengineering23@gmail.com |

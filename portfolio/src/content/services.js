@@ -30,22 +30,10 @@ export const servicesPage = {
       { icon: 'Headset', label: 'Reliable Support' },
     ],
   },
-  standards: {
-    title: { lead: 'Standards &', accent: 'Compliance' },
-    intro:
-      'We deliver advanced fire protection systems that are engineered to detect, control and suppress fire hazards effectively. Our solutions ensure safety of people, property and operations across all types of facilities.',
-    items: [
-      { code: 'NBC', name: 'National Building Code of India' },
-      { code: 'IS', name: 'Indian Standards (BIS)' },
-      { code: 'NFPA', name: 'National Fire Protection Association (incl. NFPA 13 for sprinklers)' },
-      { code: 'State Fire Act', name: 'Maharashtra State Fire Act and local fire safety regulations' },
-    ],
-  },
 }
 
 export const serviceDetail = {
   highlightsTitle: 'What We Provide',
-  standardsTitle: 'Standards We Follow',
   applicationsTitle: 'Ideal For',
   otherServicesTitle: { lead: 'Other', accent: 'Services' },
   backLabel: 'All services',
@@ -72,7 +60,6 @@ export const services = [
       'Yard hydrants',
       'All associated accessories',
     ],
-    standards: ['NBC', 'IS', 'NFPA'],
     applications: [
       'Industrial plants',
       'Commercial buildings',
@@ -106,7 +93,6 @@ export const services = [
       'Accurate hydraulic design',
       'High-quality pipes, valves and accessories',
     ],
-    standards: ['NFPA 13', 'IS'],
     applications: [
       'Factories',
       'Commercial complexes',
@@ -141,7 +127,6 @@ export const services = [
       'Voice evacuation systems',
       'Integration with other safety systems',
     ],
-    standards: [],
     applications: ['Commercial', 'Industrial', 'Institutional', 'High-risk environments'],
     seo: {
       title: 'Fire Alarm & Detection Systems',
@@ -170,7 +155,6 @@ export const services = [
       'Refilling, hydrostatic testing and annual servicing',
       'Proper placement and clear signage',
     ],
-    standards: ['NBC', 'IS'],
     applications: [],
     seo: {
       title: 'Fire Extinguisher Supply, Refilling & Servicing',
@@ -187,7 +171,6 @@ export const services = [
     // TODO: confirm with Sharayu — the profile only has a summary card for Fire Doors (no detailed description).
     detail: ['Certified fire doors that prevent the spread of fire and enhance building safety.'],
     highlights: [],
-    standards: [],
     applications: [],
     seo: {
       title: 'Fire Doors',
@@ -214,7 +197,6 @@ export const services = [
       'Compliance verification',
       'Liaison with authorities till final approval',
     ],
-    standards: ['NBC', 'State Fire Act', 'Local fire safety regulations'],
     applications: [],
     seo: {
       title: 'Fire NOC Assistance',
@@ -244,7 +226,6 @@ export const services = [
       'Technical specifications',
       'Detailed drawing preparation',
     ],
-    standards: ['NBC', 'IS', 'NFPA', 'International standards'],
     applications: ['Industrial', 'Commercial', 'Residential', 'Institutional', 'High-rise buildings'],
     seo: {
       title: 'Fire Protection Design & Engineering',

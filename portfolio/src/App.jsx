@@ -10,7 +10,6 @@ import './styles/global.css'
 import Layout from './components/layout/Layout'
 import AboutPage from './pages/AboutPage'
 import AreasPage from './pages/AreasPage'
-import AssociationPage from './pages/AssociationPage'
 import ClientsPage from './pages/ClientsPage'
 import ContactPage from './pages/ContactPage'
 import HomePage from './pages/HomePage'
@@ -30,7 +29,6 @@ const pages = {
   process: ProcessPage,
   industries: IndustriesPage,
   clients: ClientsPage,
-  association: AssociationPage,
   areas: AreasPage,
   contact: ContactPage,
   notFound: NotFoundPage,

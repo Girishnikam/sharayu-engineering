@@ -18,11 +18,6 @@ export default function Footer() {
           </Link>
           <p className={styles.promise}>{site.promise.join(' • ')}</p>
           <p className={styles.about}>{footer.about}</p>
-          <p className={styles.association}>
-            <span className="script">{site.association.prefix}</span> <strong>{site.association.name}</strong>
-            <br />
-            <span>{site.association.description}</span>
-          </p>
         </div>
 
         <nav aria-labelledby="footer-links">

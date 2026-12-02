@@ -14,14 +14,12 @@ export const home = {
   hero: {
     eyebrow: 'Complete Fire Solution',
     title: { lead: 'Protecting Lives.', accent: 'Securing Tomorrow.' },
-    text: 'A trusted name in fire protection and life safety solutions with over 12 years of rich industry experience — in association with Vishwaraaj Industrial Projects, a Government of Maharashtra licensed fire prevention & life safety agency.',
+    text: 'A trusted name in fire protection and life safety solutions with over 12 years of rich industry experience — delivering complete fire safety solutions that ensure the protection of lives, assets and the environment.',
     primaryCta: { label: 'Explore Our Services', to: '/services' },
     secondaryCta: { label: 'Talk to an Expert', to: '/contact' },
     // Optional hero photo in public/images/ (e.g. 'images/hero.jpg'). Fallback: illustrated panel.
     image: null,
     imageAlt: 'Fire protection pump room and piping installed by Sharayu Engineering',
-    badges: ['NBC', 'IS', 'NFPA'],
-    badgesLabel: 'Systems engineered as per',
   },
   statsTitle: 'Sharayu Engineering at a glance',
   about: {
@@ -55,9 +53,6 @@ export const home = {
     eyebrow: 'Trusted By',
     title: { lead: 'Our Valued', accent: 'Clients' },
     cta: { label: 'View Our Clients', to: '/clients' },
-  },
-  association: {
-    cta: { label: 'About the Association', to: '/association' },
   },
   areas: {
     eyebrow: 'Expanding',

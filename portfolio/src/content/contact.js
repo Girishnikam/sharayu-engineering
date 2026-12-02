@@ -7,7 +7,7 @@ export const contactPage = {
   seo: {
     title: 'Contact Us',
     description:
-      'Contact Sharayu Engineering for fire safety solutions, consultations and Fire NOC support. Call 9527139867 or email sharayuengineering23@gmail.com. Offices in Pune and Kopargaon.',
+      'Contact Sharayu Engineering for fire safety solutions, consultations and Fire NOC support. Call 9527139867 or email sharayuengineering23@gmail.com. Offices in Shirdi and Kopargaon.',
   },
   breadcrumb: 'Contact Us',
   hero: {

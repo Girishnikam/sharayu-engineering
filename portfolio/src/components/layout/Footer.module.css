@@ -28,14 +28,6 @@
   max-width: 36ch;
 }
 
-.association strong {
-  color: #fff;
-}
-
-.association span:last-child {
-  font-size: var(--fs-xs);
-}
-
 .heading {
   position: relative;
   margin-bottom: 1.25rem;

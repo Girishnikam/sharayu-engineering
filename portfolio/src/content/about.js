@@ -7,7 +7,7 @@ export const about = {
   seo: {
     title: 'About Us',
     description:
-      'Sharayu Engineering — over 12 years of experience in fire protection and life safety solutions, in association with Vishwaraaj Industrial Projects, a Government of Maharashtra licensed agency.',
+      'Sharayu Engineering — over 12 years of experience delivering complete fire protection and life safety solutions for projects across India and internationally.',
   },
   breadcrumb: 'About Us',
   hero: {
@@ -22,7 +22,6 @@ export const about = {
     title: { lead: 'Protecting Lives.', accent: 'Securing Tomorrow.' },
     paragraphs: [
       'Sharayu Engineering is a trusted name in the field of fire protection and life safety solutions with over 12 years of rich industry experience. We deliver complete fire safety solutions that ensure the protection of lives, assets and the environment.',
-      'We are proud to be in association with Vishwaraaj Industrial Projects, a Government of Maharashtra licensed fire prevention & life safety agency. This strong association enables us to provide reliable, compliant and high-quality fire protection solutions for projects across India and internationally.',
       'At Sharayu Engineering, we offer end-to-end solutions — from perfect design and engineering to supply, installation, testing, commissioning and annual maintenance services. Our integrated approach ensures every system we deliver is efficient, reliable and built to last.',
       "We have successfully executed projects across all major sectors including industrial, commercial, residential, institutional, infrastructure, energy, hospitality, healthcare, warehouses, pharmaceuticals and many more. Whether it's a small facility or a large-scale complex, we bring the same commitment to safety, quality, transparency and long-term value.",
       'With a team of experienced professionals, advanced technical expertise and a client-first mindset, Sharayu Engineering continues to be a preferred partner for organizations that value safety, compliance and excellence.',
@@ -35,12 +34,6 @@ export const about = {
       value: '12+',
       label: 'Years of Experience',
       detail: 'Delivering trusted fire safety solutions since 2013.',
-    },
-    {
-      icon: 'Handshake',
-      value: 'VIP',
-      label: 'In Association with Vishwaraaj Industrial Projects',
-      detail: 'Government of Maharashtra licensed fire prevention & life safety agency.',
     },
     {
       icon: 'Globe',

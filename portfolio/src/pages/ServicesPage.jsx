@@ -7,7 +7,7 @@ import shared from './pages.module.css'
 import styles from './ServicesPage.module.css'
 
 export default function ServicesPage() {
-  const { intro, guarantees, standards } = servicesPage
+  const { intro, guarantees } = servicesPage
 
   return (
     <>
@@ -27,17 +27,8 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="section section--alt" aria-labelledby="services-standards">
+      <section className="section section--alt" aria-label={guarantees.title}>
         <div className="container">
-          <SectionHeader id="services-standards" title={standards.title} text={standards.intro} />
-          <ul className={styles.standards}>
-            {standards.items.map((standard) => (
-              <li key={standard.code}>
-                <span className={styles.code}>{standard.code}</span>
-                <span>{standard.name}</span>
-              </li>
-            ))}
-          </ul>
           <p className={shared.stripTitle}>{guarantees.title}</p>
           <ul className={shared.strip}>
             {guarantees.items.map((item) => (

@@ -25,7 +25,7 @@ src/
   content/        ← ALL page copy and company data (edit text here, not in components)
     site.js         brand, contact details, navigation, footer, SEO defaults
     home.js about.js services.js process.js industries.js
-    clients.js association.js areas.js contact.js notFound.js
+    clients.js areas.js contact.js notFound.js
   routes/routeMeta.js  ← route list, breadcrumbs, SEO lookup, static paths
   App.jsx         ← maps route ids to page components
   pages/          ← one component per page (render content, no hardcoded copy)

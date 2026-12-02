@@ -1,5 +1,4 @@
 import { Link } from 'react-router'
-import AssociationBand from '../components/sections/AssociationBand'
 import ClientGrid from '../components/sections/ClientGrid'
 import IndustryGrid from '../components/sections/IndustryGrid'
 import ProcessSteps from '../components/sections/ProcessSteps'
@@ -54,14 +53,6 @@ export default function HomePage() {
                 {hero.secondaryCta.label}
               </Link>
             </div>
-            <p className={styles.badges}>
-              <span>{hero.badgesLabel}</span>
-              {hero.badges.map((badge) => (
-                <span key={badge} className={styles.badge}>
-                  {badge}
-                </span>
-              ))}
-            </p>
           </div>
           <div className={styles.heroMedia}>
             <Media src={hero.image} alt={hero.imageAlt} icon="Flame" label={site.tagline} ratio="1 / 1" priority />
@@ -148,13 +139,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section" aria-label={site.association.name}>
-        <div className="container">
-          <AssociationBand cta={home.association.cta} />
-        </div>
-      </section>
-
-      <section className="section section--alt" aria-labelledby="home-areas">
+      <section className="section" aria-labelledby="home-areas">
         <div className="container text-center">
           <SectionHeader id="home-areas" eyebrow={home.areas.eyebrow} title={home.areas.title} text={home.areas.text} />
           <ul className={`chip-list ${shared.centerChips}`}>

@@ -1,7 +1,6 @@
 import { matchPath } from 'react-router'
 import { about } from '../content/about'
 import { areas } from '../content/areas'
-import { association } from '../content/association'
 import { clients } from '../content/clients'
 import { contactPage } from '../content/contact'
 import { home } from '../content/home'
@@ -39,7 +38,6 @@ export const routes = [
   { id: 'process', path: '/process', seo: processPage.seo, breadcrumb: processPage.breadcrumb },
   { id: 'industries', path: '/industries', seo: industries.seo, breadcrumb: industries.breadcrumb },
   { id: 'clients', path: '/clients', seo: clients.seo, breadcrumb: clients.breadcrumb },
-  { id: 'association', path: '/association', seo: association.seo, breadcrumb: association.breadcrumb },
   { id: 'areas', path: '/areas-we-serve', seo: areas.seo, breadcrumb: areas.breadcrumb },
   { id: 'contact', path: '/contact', seo: contactPage.seo, breadcrumb: contactPage.breadcrumb },
 ]
