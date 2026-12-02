@@ -17,7 +17,7 @@ const absoluteAsset = (path) => {
 
 function organization() {
   const [mainOffice] = site.contact.offices
-  const logo = absoluteAsset(site.brand.logoSrc)
+  const logo = absoluteAsset(site.brand.logo)
 
   return {
     '@type': 'LocalBusiness',

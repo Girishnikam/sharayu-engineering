@@ -14,7 +14,7 @@ export default function Footer() {
       <div className={`container ${styles.grid}`}>
         <div className={styles.brandCol}>
           <Link to="/" className={styles.brand}>
-            <Logo variant="light" />
+            <Logo variant="inverse" />
           </Link>
           <p className={styles.promise}>{site.promise.join(' • ')}</p>
           <p className={styles.about}>{footer.about}</p>

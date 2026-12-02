@@ -12,10 +12,11 @@ export const site = {
   closingLine: "We don't just install systems, we create safer environments for a better tomorrow.",
 
   brand: {
-    // Place the official logo in public/images/ and set its path here (e.g. 'images/logo.png').
-    // While null, a built-in SVG rendition of the mark is shown.
-    logoSrc: null,
-    logoAlt: 'Sharayu Engineering logo',
+    // Logo files live in public/images/ (vector SVGs; generated from the company's logo artwork).
+    logo: 'images/logo.svg', // full stacked logo — used for structured data
+    headerLogo: { src: 'images/logo-horizontal.svg', width: 1483, height: 386 },
+    footerLogo: { src: 'images/logo-horizontal-dark.svg', width: 1483, height: 386 },
+    logoAlt: 'Sharayu Engineering',
   },
 
   contact: {

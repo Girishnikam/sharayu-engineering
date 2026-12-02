@@ -58,14 +58,16 @@ branded placeholder is shown, so the site never displays broken images.
 
 | What | Where to set it |
 |---|---|
-| Logo | `site.brand.logoSrc` in `site.js` (e.g. `'images/logo.png'`) |
+| Logo | `site.brand` in `site.js` — `headerLogo` (header), `footerLogo` (white version for the footer), `logo` (structured data) |
 | Social share image (1200×630) | `site.seo.ogImage` in `site.js` |
 | Home hero photo | `home.hero.image` in `home.js` |
 | About photo | `about.image` in `about.js` |
 | Service photos | `image` on each service in `services.js` |
 | Client logos | `logo` on each client in `clients.js` — **only with the client's permission** |
 
-Also replace `public/favicon.svg` with the official mark if desired.
+Logo files (all vector SVG, recreated from the company's logo artwork): `images/logo.svg` (full stacked logo),
+`images/logo-mark.svg` (icon only), `images/logo-horizontal.svg` / `images/logo-horizontal-dark.svg` (header/footer
+lock-ups). Browser icons: `public/favicon.svg` and `public/apple-touch-icon.png` (180×180).
 
 ## Deployment (GitHub Pages)
 
